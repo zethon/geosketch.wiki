@@ -10,3 +10,5 @@ factoids
 subregions
 name
 ```
+
+* the `name` and `type` pair must be unique across all regions
